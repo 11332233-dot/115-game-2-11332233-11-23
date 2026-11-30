@@ -36,20 +36,28 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - "\u6211\u8981\u770B\u96FB\u5F71"
+      - Bg
+      - "\u80CC\u666F1"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
+      strings:
+      - Character
+      - "\u54C8\u56C9"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u597D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
       strings:
       - 
       - 
@@ -59,12 +67,175 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u7D66\u6211\u9322"
+      - "\u9019\u88E1\u662F\u54EA\u88E1\uFF1F"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - Character
+      - "\u6211\u54EA\u77E5\u9053"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u4E5F\u4E0D\u77E5\u9053"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u662F\u8AB0\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u55EF\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - Character
+      - BANG BANG
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u4E0D\u8981\u77E5\u9053\u6BD4\u8F03\u597D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings:
+      - Character
+      - nayyyyy
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54C8\u54C8\u2026\u958B\u73A9\u7B11\u7684"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8981\u5403\u6771\u897F\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - Bg
+      - "\u80CC\u666F2"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - Character
+      - "\u9B5A"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6709\u9B5A\u6B38\u54C8\u54C8"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8981\u5403\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
       strings:
       - EndScenario
       isEmpty: 0
@@ -72,7 +243,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Start
     type: 1
-    textLength: 85
+    textLength: 258
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}
     entityIndexTbl: 
@@ -106,9 +277,89 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u54C8\u56C9"
+      - "\uFF1F\uFF1F\uFF1F"
+      - "\u54C8\u56C9"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u54C8\u56C9.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u6211\u54EA\u77E5\u9053"
+      - "\uFF1F\uFF1F\uFF1F"
+      - "\u6211\u54EA\u77E5\u9053"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u6211\u54EA\u77E5\u9053.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - BANG BANG
+      - "\uFF1F\uFF1F\uFF1F"
+      - BANG BANG
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - BANG BANG.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u9B5A"
+      - "\uFF1F\uFF1F\uFF1F"
+      - "\u9B5A"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u9B5A.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - nayyyyy
+      - "\uFF1F\uFF1F\uFF1F"
+      - nayyyyy
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - nayyyyy.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Character
     type: 1
-    textLength: 166
+    textLength: 275
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}
   - rows:
@@ -134,9 +385,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u80CC\u666F1"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 3
+      - 
+      - "\u80CC\u666F1.jpg"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u80CC\u666F2"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u80CC\u666F2.jpg"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 138
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}
   - rows:
@@ -478,20 +759,28 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - "\u6211\u8981\u770B\u96FB\u5F71"
+      - Bg
+      - "\u80CC\u666F1"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
+      strings:
+      - Character
+      - "\u54C8\u56C9"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u597D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
       strings:
       - 
       - 
@@ -501,12 +790,175 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u7D66\u6211\u9322"
+      - "\u9019\u88E1\u662F\u54EA\u88E1\uFF1F"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - Character
+      - "\u6211\u54EA\u77E5\u9053"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u4E5F\u4E0D\u77E5\u9053"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u662F\u8AB0\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u55EF\u2026\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - Character
+      - BANG BANG
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u4E0D\u8981\u77E5\u9053\u6BD4\u8F03\u597D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings:
+      - Character
+      - nayyyyy
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54C8\u54C8\u2026\u958B\u73A9\u7B11\u7684"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8981\u5403\u6771\u897F\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - Bg
+      - "\u80CC\u666F2"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - Character
+      - "\u9B5A"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6709\u9B5A\u6B38\u54C8\u54C8"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8981\u5403\u55CE\uFF1F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
       strings:
       - EndScenario
       isEmpty: 0
@@ -514,6 +966,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Start
     type: 1
-    textLength: 85
+    textLength: 258
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}

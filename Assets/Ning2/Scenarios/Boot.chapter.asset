@@ -44,9 +44,89 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u54C8\u56C9"
+      - "\uFF1F\uFF1F\uFF1F"
+      - "\u54C8\u56C9"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u54C8\u56C9.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u6211\u54EA\u77E5\u9053"
+      - "\uFF1F\uFF1F\uFF1F"
+      - "\u6211\u54EA\u77E5\u9053"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u6211\u54EA\u77E5\u9053.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - BANG BANG
+      - "\uFF1F\uFF1F\uFF1F"
+      - BANG BANG
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - BANG BANG.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u9B5A"
+      - "\uFF1F\uFF1F\uFF1F"
+      - "\u9B5A"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u9B5A.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - nayyyyy
+      - "\uFF1F\uFF1F\uFF1F"
+      - nayyyyy
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - nayyyyy.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Character
     type: 1
-    textLength: 166
+    textLength: 275
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}
   - rows:
@@ -72,9 +152,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u80CC\u666F1"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 3
+      - 
+      - "\u80CC\u666F1.jpg"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u80CC\u666F2"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u80CC\u666F2.jpg"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 138
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}
   - rows:
