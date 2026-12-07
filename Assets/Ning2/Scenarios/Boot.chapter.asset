@@ -57,6 +57,14 @@ MonoBehaviour:
       - 1
       - 
       - "\u54C8\u56C9.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5653.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,6 +81,14 @@ MonoBehaviour:
       - 1
       - 
       - "\u6211\u54EA\u77E5\u9053.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5653.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -89,6 +105,14 @@ MonoBehaviour:
       - 1
       - 
       - BANG BANG.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5653.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -105,6 +129,14 @@ MonoBehaviour:
       - 1
       - 
       - "\u9B5A.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5653.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -121,12 +153,44 @@ MonoBehaviour:
       - 1
       - 
       - nayyyyy.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5653.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u62DC\u8A17~"
+      - "\uFF1F\uFF1F\uFF1F"
+      - "\u62DC\u8A17~"
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u62DC\u8A17~.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5653.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Character
     type: 1
-    textLength: 275
+    textLength: 352
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}
   - rows:
@@ -182,9 +246,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u5E97\u54E1\u7D50\u5C40"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 3
+      - 
+      - "\u5E97\u54E1\u7D50\u5C40.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u5594\u6211\u662F\u4E00\u96BB\u9B5A"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 3
+      - 
+      - "\u5594\u6211\u662F\u4E00\u96BB\u9B5A.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u9B5A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Texture
     type: 1
-    textLength: 138
+    textLength: 190
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}
   - rows:
@@ -394,9 +503,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM_01
+      - BGM_01
+      - Bgm
+      - BGM_01.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Ning2/Scenarios/Ning2.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 62
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f24b1016a7c0f0e4e98804956370374f, type: 3}
   - rows:
